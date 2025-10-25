@@ -1,0 +1,20 @@
+{% extends "movie/base.html" %}
+
+
+{% block title %}About — My Site{% endblock %}
+
+
+{% block content %}
+<h2>About</h2>
+<p>{{ description }}</p>
+
+
+<h3>Team</h3>
+<ul>
+{% for member in team %}
+<li>{{ member.name }} — {{ member.role }}</li>
+{% empty %}
+<li>Team information not provided.</li>
+{% endfor %}
+</ul>
+{% endblock %}

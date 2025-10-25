@@ -1,0 +1,20 @@
+{% extends "movie/base.html" %}
+
+
+{% block title %}Home — My Site{% endblock %}
+
+
+{% block header %}Welcome to My Site{% endblock %}
+
+
+{% block content %}
+<h2>Home</h2>
+<p>This is the homepage. Below is a short list of features.</p>
+<ul>
+{% for item in features %}
+<li>{{ item }}</li>
+{% empty %}
+<li>No features available yet.</li>
+{% endfor %}
+</ul>
+{% endblock %}
